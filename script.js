@@ -8,7 +8,7 @@ const reels = [
     sharecount: 34,
     userprofile: "https://images.unsplash.com/photo-1586078130702-d208859b6223?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fG1vZGVsc3xlbnwwfHwwfHx8MA%3D%3D",
     captions: "Chasing sunsets 🌅",
-    video: "./reels/video1.mp4"
+    video: "reels/16987645-uhd_2160_3840_24fps.mp4"
   },
   {
     username: "travel_with_riya",
@@ -19,7 +19,7 @@ const reels = [
     sharecount: 98,
     userprofile: "https://randomuser.me/api/portraits/women/21.jpg",
     captions: "Mountains are calling 🏔️",
-    video: "./reels/video2.mp4"
+    video: "reels/12117972-hd_1080_1920_60fps.mp4"
   },
   {
     username: "fit_ankit",
@@ -30,18 +30,18 @@ const reels = [
     sharecount: 67,
     userprofile: "https://randomuser.me/api/portraits/men/32.jpg",
     captions: "No pain no gain 💪",
-    video: "./reels/video3.mp4"
+    video: "reels/10366920-hd_1080_1920_24fps.mp4"
   },
   {
-    username: "foodie_soul",
+    username: "Photohsoot",
     likecount: 8740,
     isliked: true,
     commentcount: 430,
     isfollowed: true,
     sharecount: 120,
     userprofile: "https://randomuser.me/api/portraits/women/45.jpg",
-    captions: "Street food vibes 😋",
-    video: "reels/food.mp4"
+    captions: "Clicking pictures",
+    video: "reels/8126493-hd_1080_1920_25fps.mp4"
   },
   {
     username: "tech_guru",
@@ -52,7 +52,7 @@ const reels = [
     sharecount: 25,
     userprofile: "https://randomuser.me/api/portraits/men/55.jpg",
     captions: "Coding all night 💻",
-    video: "reels/tech.mp4"
+    video: "reels/8126493-hd_1080_1920_25fps.mp4"
   },
   {
     username: "dance_with_me",
@@ -63,7 +63,7 @@ const reels = [
     sharecount: 200,
     userprofile: "https://randomuser.me/api/portraits/women/65.jpg",
     captions: "Feel the beat 🎶",
-    video: "reels/dance.mp4"
+    video: "reels/8929511-hd_1080_1920_30fps.mp4"
   },
   {
     username: "nature_clicks",
@@ -74,7 +74,7 @@ const reels = [
     sharecount: 54,
     userprofile: "reels/video4.mp4",
     captions: "Peace in nature 🌿",
-    video: "reels/video4.mp4"
+    video: "reels/15678857_1080_1920_30fps.mp4"
   },
   {
     username: "Dadda_Williams",
@@ -85,7 +85,7 @@ const reels = [
     sharecount: 310,
     userprofile: "https://images.unsplash.com/photo-1597339749183-6f59e70e685c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDV8fHxlbnwwfHx8fHw%3D",
     captions: "Relatable AF 😂",
-    video: "reels/dadda.mp4"
+    video: "reels/7812405-hd_1080_1920_25fps.mp4"
   },
   {
     username: "fashion_diva",
@@ -96,7 +96,7 @@ const reels = [
     sharecount: 90,
     userprofile: "https://randomuser.me/api/portraits/women/90.jpg",
     captions: "OOTD 💃",
-    video: "reels/fashion.mp4"
+    video: "reels/8126496-hd_1080_1920_25fps.mp4"
   },
   {
     username: "gaming_zone",
@@ -107,7 +107,7 @@ const reels = [
     sharecount: 150,
     userprofile: "https://randomuser.me/api/portraits/men/95.jpg",
     captions: "Clutch moment 🎮🔥",
-    video: "reels/game.mp4"
+    video: "reels/6090853-uhd_2160_3840_25fps.mp4"
   }
 ];
 
